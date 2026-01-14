@@ -1,0 +1,54 @@
+<div class="header">
+  <p>Bondoc, Jonas Jason D.</p>
+  <p>WD - 302</p>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Date Pipe</h3>
+    <p>Full: {{ presentDate | date:'fullDate' }}</p>
+    <p>Short Date:{{ presentDate | date:'shortDate' }}</p>
+    <p>Full Date:{{ presentDate | date:'fullDate' }}</p>
+    <p>Custom Format (M/dd/yyyy):{{ presentDate | date:'M/dd/yyyy' }}</p>
+    <p>Time (hours and minutes):{{ presentDate | date:'h:mm' }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Async Pipe</h3>
+    <p>{{ time$ | async | date:'mediumTime' }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Slice Pipe</h3>
+    <h4>{{ fruits | slice:2 }}</h4>
+    <h5>{{ fruits | slice:1:4 }}</h5>
+    <h6>{{ fruits | slice:-2 }}</h6>
+    <h6>{{ fruits | slice:-4:-2 }}</h6>
+  </div>
+
+  <div class="card">
+    <h3>Currency Pipe</h3>
+    <div class="inline">
+      <p>{{ price | currency }}</p>
+      <p>{{ price | currency:'INR' }}</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Decimal Pipe</h3>
+    <p>{{ decimalNum1 | number:'3.1' }}</p>
+    <p>{{ decimalNum1 | number:'2.1-4' }}</p>
+  </div>
+
+  <div class="card">
+    <h3>UpperCase and LowerCase Pipes</h3>
+    <p>{{ fruits[0] | uppercase }}</p>
+    <p>{{ fruits[1] | lowercase }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Percent Pipe</h3>
+    <p>{{ 0.75 | percent }}</p>
+  </div>
+</div>
